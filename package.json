@@ -1,0 +1,10 @@
+{
+  "name": "maisdindin",
+  "version": "1.0.0",
+  "description": "O melhor app de controle financeiro",
+  "main": "index.js",
+  "repository": "https://github.com/lucassj10/maisdindin.git",
+  "author": "lucassj10 <lucas.santanna.justino@gmail.com>",
+  "license": "MIT",
+  "private": true
+}

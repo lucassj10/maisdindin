@@ -35,6 +35,9 @@ yarn-error.*
 .env*.local
 # .env.example é versionado intencionalmente
 
+# Firebase Admin SDK — chave de serviço (NUNCA commitar)
+scripts/serviceAccountKey.json
+
 # typescript
 *.tsbuildinfo
 

@@ -16,30 +16,27 @@ App de controle financeiro para Gen Z e Millennials, desenvolvido em **Expo (Rea
 
 ## 🔥 2. Configuração do Firebase
 
-- [ ] Instalar SDK do Firebase: `firebase` / `@react-native-firebase/app`
-- [ ] Criar arquivo `firebaseConfig.ts` com as credenciais do projeto
-- [ ] Configurar **Firebase Auth** (e-mail/senha + Google Sign-In)
-- [ ] Configurar **Firestore** com as regras de segurança
-- [ ] Configurar **Supabase Storage** (foto de perfil)
-- [ ] Testar conexão com o emulador Firebase (opcional, mas recomendado)
+- [x ] Instalar SDK do Firebase: `firebase` / `@react-native-firebase/app`
+- [x ] Criar arquivo `firebaseConfig.ts` com as credenciais do projeto
+- [x ] Configurar **Firebase Auth** (e-mail/senha + Google Sign-In)
+- [x ] Configurar **Firestore** com as regras de segurança
+- [x ] Testar conexão com o emulador Firebase (opcional, mas recomendado)
 
 ---
 
-## 🗂️ 3. Arquitetura e Estrutura do Projeto
+## 🗂️ 3. Arquitetura e Estrutura do Projeto (Expo Router)
 
-- [ ] Definir estrutura de pastas:
+- [ ] Definir estrutura de pastas na raiz (Padrão Expo):
+  ```text
+  /
+  ├── app/          ← Rotas e telas (Expo Router)
+  ├── components/   ← Componentes reutilizáveis
+  ├── hooks/        ← Custom hooks (ex: useAuth)
+  ├── services/     ← Lógica de backend e integrações (Firebase)
+  ├── store/        ← Gerenciamento de estado global (Zustand)
+  └── types/        ← Tipagens TypeScript globais
   ```
-  src/
-  ├── components/
-  ├── screens/
-  ├── navigation/
-  ├── hooks/
-  ├── services/   ← chamadas Firebase
-  ├── store/      ← estado global (Zustand ou Context)
-  └── types/
-  ```
-- [ ] Instalar e configurar gerenciador de estado: **Zustand** (recomendado)
-- [ ] Configurar **React Navigation** (stack + bottom tabs)
+- [ ] Instalar e configurar gerenciador de estado: **Zustand**
 - [ ] Definir biblioteca de estilização (NativeWind, Tamagui ou StyleSheet nativo)
 
 ---
@@ -94,7 +91,6 @@ App de controle financeiro para Gen Z e Millennials, desenvolvido em **Expo (Rea
 
 - [ ] Tela de perfil com nome e e-mail
 - [ ] Editar nome
-- [ ] Upload de foto de perfil (Firebase Storage)
 - [ ] Botão de **logout**
 - [ ] Opção de **excluir conta**
 
@@ -121,7 +117,9 @@ App de controle financeiro para Gen Z e Millennials, desenvolvido em **Expo (Rea
 
 ## 💡 Pós-MVP – Backlog Freemium
 
+- [ ] **Proteção de Acesso:** Exigir FaceID / Biometria ao abrir o app
 - [ ] **Metas financeiras** (`/users/{userId}/metas`)
+- [ ] Upload de foto de perfil
 - [ ] Conteúdo educacional (`/conteudo_educacional`)
 - [ ] Plano Premium: relatórios avançados, exportar CSV, múltiplas contas
 - [ ] Notificações push (lembretes de registro)

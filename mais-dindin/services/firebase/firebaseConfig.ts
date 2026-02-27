@@ -1,6 +1,6 @@
-import { initializeApp, getApps, getApp } from 'firebase/app';
+import { initializeApp, getApps, getApp, FirebaseApp } from 'firebase/app';
 // @ts-ignore: O TypeScript pode não encontrar o export no ambiente atual, mas o Metro bundler resolve corretamente no React Native
-import { initializeAuth, getReactNativePersistence, getAuth } from 'firebase/auth';
+import { initializeAuth, getReactNativePersistence, getAuth, Auth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
@@ -15,8 +15,8 @@ const firebaseConfig = {
 };
 
 // Evita reinicializar o app em hot reloads (desenvolvimento)
-let app;
-let auth;
+let app: FirebaseApp;
+let auth: Auth;
 
 if (getApps().length === 0) {
   app = initializeApp(firebaseConfig);
